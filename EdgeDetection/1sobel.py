@@ -1,4 +1,4 @@
-# 18.07.25--Abdussamet Türkoğlu--Sobel edge detection in a webcam feed
+# 18.07.25--Abdussamet  Türkoğlu--Sobel edge detection in a webcam feed
 import cv2 as cv
 capture = cv.VideoCapture(0)
 
